@@ -1,0 +1,17 @@
+[
+  {"id": "order-status", "topic": "order status",
+   "keywords": ["order", "delivery", "track", "package", "arrive", "shipped"],
+   "answer": "Your most recent order has been shipped and is expected to arrive within two business days. You will receive an SMS with the tracking link."},
+  {"id": "billing", "topic": "billing and refunds",
+   "keywords": ["bill", "billing", "refund", "charged", "invoice", "payment"],
+   "answer": "Refunds are processed to the original payment method within five to seven business days after the returned item is received."},
+  {"id": "hours", "topic": "support hours",
+   "keywords": ["hours", "open", "timing", "when", "support", "available"],
+   "answer": "Our support team is available Monday to Saturday, 9 AM to 9 PM Indian Standard Time."},
+  {"id": "returns", "topic": "returns",
+   "keywords": ["return", "exchange", "replace", "damaged", "wrong"],
+   "answer": "You can return or exchange an item within 30 days of delivery, as long as it is unused and in its original packaging."},
+  {"id": "warranty", "topic": "warranty",
+   "keywords": ["warranty", "guarantee", "repair", "service", "broken"],
+   "answer": "Every product includes a one-year warranty covering manufacturing defects, with free repair or replacement."}
+]
